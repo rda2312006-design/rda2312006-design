@@ -1,16 +1,36 @@
-## Hi there 👋
+# 👋 Hi, I'm Mostafa Reda
 
-<!--
-**rda2312006-design/rda2312006-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Junior Full Stack Developer
 
-Here are some ideas to get you started:
+Information Systems Student passionate about building modern and responsive web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 About Me
+- 🎓 Information Systems Student
+- 💻 Interested in Full Stack Development
+- 🌱 Currently improving my programming skills
+- 🎯 Goal: Become a Professional Software Developer
+
+### 🛠️ Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- PHP
+- MySQL
+- Git & GitHub
+
+### 📂 Projects
+
+- MR Store – E-commerce Website
+- Smart Parking System
+- Watch Brand Website
+
+### 📫 Contact
+
+- GitHub: [@rda2312006-design](https://github.com/rda2312006-design)
+
+---
+
+⭐ Thanks for visiting my profile!
