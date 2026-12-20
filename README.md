@@ -1,5 +1,4 @@
-
-### Hi there 👋 I'm Mostafa Reda
+      Mostafa Reda | مصطفي رضا
 
 - 💻 I'm a Junior Full Stack Web Developer.
 - 🎓 I'm studying Information Systems.
