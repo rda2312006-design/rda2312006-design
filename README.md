@@ -1,116 +1,81 @@
 
-### Hi there 👋
+### Hi there 👋 I'm Mostafa Reda
 
-- 🌱 I’m currently learning Web Development Technologies in Frontend <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" alt="angular-js" width="25" height="25" />  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="25" height="25" /> Backend <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="25" height="25" />
- and Databases (MongoDB). I like to use GCP for Cloud Solutions. :octocat:
+- 💻 I'm a Junior Full Stack Web Developer.
+- 🎓 I'm studying Information Systems.
+- 🌱 I'm currently developing my skills in Frontend and Backend Development.
+- 🚀 I'm interested in building modern websites and web applications.
+- 🗄️ I work with PHP and MySQL for backend development and database management.
+- 🤖 Interested in Artificial Intelligence and modern technologies.
 
-🚀 Some of my main projects:
+---
 
-- 🔭 I’m currently working on a Project in Angular and another Project with MongoDb and NodeJS:
+🚀 **Some of my main projects:**
 
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=minoveaz&repo=angular-web-portfolio)](https://github.com/minoveaz/angular-web-portfolio)
+- 🛒 **MR Store:** E-commerce Website with product management and admin dashboard.
 
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=minoveaz&repo=node-app)](https://github.com/minoveaz/node-app)
+- 🚗 **Smart Parking:** Smart parking management system with database integration.
 
+- ⌚ **Watch Brand:** Modern watch brand website with an attractive user interface.
 
--  🤖 I work in Deloitte Robotics Spain
+---
 
-- :bar_chart: I love Stats and make cool Dashboards
-
-<p> 
-📫  Born in Bogotá, Colombia <img src="https://image.flaticon.com/icons/svg/197/197575.svg" width="13"/>
-<br>
-📌  Living in Madrid, Spain <img src="https://image.flaticon.com/icons/svg/197/197593.svg" width="13"/>
-</p>
+- 💡 I enjoy learning new technologies and solving programming problems.
+- 📊 Interested in database management and software development.
+- 🎯 My goal is to become a professional Full Stack Developer.
 
 <hr>
 
 ## Follow Me
 
-
-[![Gmail Badge](https://img.shields.io/badge/-ing.miller.vega@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:ing.miller.vega@gmail.com)](mailto:ing.miller.vega@gmail.com)
-[![Linkedin Badge](https://img.shields.io/badge/-minoveaz-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/minoveaz/)](https://www.linkedin.com/in/minoveaz/)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white&link=https://github.com/minoveaz)](https://github.com/minoveaz)
-[![Twitter Badge](https://img.shields.io/badge/-@minoveaz-00acee?style=flat&logo=Twitter&logoColor=white)](https://twitter.com/intent/follow?screen_name=minoveaz "Follow on Twitter")
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rda2312006-design)
 
 <hr>
 
 ## ⚡ Technologies
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
-![Nodejs](https://img.shields.io/badge/-Nodejs-black?style=flat-square&logo=Node.js)
+### Frontend Development
+
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-563D7C?style=flat-square&logo=bootstrap)
-![MongoDB](https://img.shields.io/badge/-MongoDB-black?style=flat-square&logo=mongodb)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-black?style=flat-square&logo=google-cloud)
+
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
+
+### Backend Development
+
+![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+
+### Database
+
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+### Tools
+
 ![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
+
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)
-![BitBucket](https://img.shields.io/badge/-BitBucket-darkblue?style=flat-square&logo=bitbucket)
+
+![VSCode](https://img.shields.io/badge/-VSCode-007ACC?style=flat-square&logo=visualstudiocode)
 
 <hr>
 
-![Github Stats](https://github-readme-stats.vercel.app/api?username=minoveaz&count_private=true&show_icons=true)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=minoveaz&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+## 📊 Github Stats
 
-![visitors](https://visitor-badge.glitch.me/badge?page_id=minoveaz)
+![Github Stats](https://github-readme-stats.vercel.app/api?username=rda2312006-design&show_icons=true&theme=tokyonight)
 
-<hr>
-
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C421%20hrs%2056%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-738%20hrs%2053%20mins-blue?style=flat)
-
-![Profile Views](http://img.shields.io/badge/Profile%20Views-90-blue?style=flat)
-
-**🐱 My GitHub Data** 
-
-> 📦 460.6 kB Used in GitHub's Storage 
- > 
-> 🏆 708 Contributions in the Year 2026
- > 
-> 🚫 Not Opted to Hire
- > 
-> 📜 32 Public Repositories 
- > 
-> 🔑 12 Private Repositories 
- > 
-**I Mostly Code in TypeScript** 
-
-```text
-TypeScript               20 repos            ███████████████░░░░░░░░░░   58.82 % 
-HTML                     7 repos             █████░░░░░░░░░░░░░░░░░░░░   20.59 % 
-JavaScript               3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.82 % 
-Shell                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
-Jupyter Notebook         1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
-```
-
-
-
-**Timeline**
-
-![Lines of Code chart](https://raw.githubusercontent.com/minoveaz/minoveaz/master/assets/bar_graph.png)
-
-
- Last Updated on 01/11/2026 18:36:52 UTC
-<!--END_SECTION:waka-->
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rda2312006-design&layout=compact&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
 
 <hr>
 
-<h2  align="center">💻 Check Out My Repos ⬇️ </h2>
+<h2 align="center">💻 Check Out My Repositories ⬇️</h2>
 
-<!--
-**minoveaz/minoveaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<hr>
 
-Here are some ideas to get you started:
+<div align="center">
 
-- 🔭 I’m currently working on ...
+### 💡 Keep Learning, Keep Building!
 
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Thanks for visiting my GitHub Profile! ⭐**
+
+</div>
